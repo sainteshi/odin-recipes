@@ -1,0 +1,1 @@
+This project is about the odin recipe. It's part of my journey to becoming a web developer. This is the foundational course.s
